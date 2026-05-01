@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paulo Miguel Balorio | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323:wght@400&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursor-trail"></div>
+
+<canvas id="matrix-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">PM.BALORIO</div>
+  <ul class="nav-links">
+    <li><a href="#about">ABOUT</a></li>
+    <li><a href="#skills">SKILLS</a></li>
+    <li><a href="#experience">EXP</a></li>
+    <li><a href="#projects">PROJECTS</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-pre">// SYSTEM INITIALIZED — WELCOME</div>
+  <h1 class="hero-name">PAULO MIGUEL<br>BALORIO</h1>
+  <p class="hero-tagline" id="tagline"><span class="blink">█</span></p>
+  <a href="#about" class="hero-cta">[ ENTER THE MATRIX ]</a>
+  <div class="hero-scroll">▼ SCROLL TO CONTINUE ▼</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header">// ABOUT.EXE</div>
+  <div class="section-sub">IDENTITY PROFILE</div>
+  <div class="section-line"></div>
+  <div class="terminal-window">
+    <div class="terminal-bar">
+      <div class="t-dot red"></div>
+      <div class="t-dot yellow"></div>
+      <div class="t-dot green"></div>
+      <div class="t-title">user@portfolio ~ bash</div>
+    </div>
+    <div class="terminal-body">
+      <p><span class="prompt">user@portfolio:~$</span> whoami</p>
+      <p class="info-line">Paulo Miguel A. Balorio</p>
+      <br>
+      <p><span class="prompt">user@portfolio:~$</span> cat profile.txt</p>
+      <p class="info-line">I'm a graduating Information Technology student at Asian College of Technology</p>
+      <p class="info-line">with hands-on internship experience as both a Front-End Developer and an IT</p>
+      <p class="info-line">Support Technician. I build clean, responsive interfaces and keep systems running.</p>
+      <br>
+      <p><span class="prompt">user@portfolio:~$</span> cat contact.json</p>
+      <p class="info-line">{</p>
+      <p class="info-line">&nbsp;&nbsp;<span class="info-label">"phone"</span>: "+63 998 476 1880",</p>
+      <p class="info-line">&nbsp;&nbsp;<span class="info-label">"email"</span>: "balorio.paulomiguel@gmail.com",</p>
+      <p class="info-line">&nbsp;&nbsp;<span class="info-label">"location"</span>: "Talisay City, Cebu, Philippines",</p>
+      <p class="info-line">&nbsp;&nbsp;<span class="info-label">"degree"</span>: "BS Information Technology (2022–2026)"</p>
+      <p class="info-line">}</p>
+      <br>
+      <p><span class="prompt">user@portfolio:~$</span> <span class="blink">█</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header">// SKILLS.SYS</div>
+  <div class="section-sub">CAPABILITIES MATRIX</div>
+  <div class="section-line"></div>
+  <div class="skills-grid" id="skills-grid">
+    <div class="skill-group">
+      <div class="skill-group-title">> PROGRAMMING & WEB</div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>HTML</span><span class="skill-pct">90%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="90"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>CSS</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>SQL</span><span class="skill-pct">80%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="80"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>C#</span><span class="skill-pct">70%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="70"></div></div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">> DESIGN & TOOLS</div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>Figma</span><span class="skill-pct">82%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="82"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>Canva</span><span class="skill-pct">88%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>MS Office Suite</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">> IT SUPPORT</div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>Hardware Troubleshooting</span><span class="skill-pct">85%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="85"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>Software Installation</span><span class="skill-pct">88%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="88"></div></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name-row"><span>System Maintenance</span><span class="skill-pct">80%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-pct="80"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-header">// EXPERIENCE.LOG</div>
+  <div class="section-sub">WORK HISTORY</div>
+  <div class="section-line"></div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="tl-header">
+        <div class="tl-title">IT SUPPORT TECHNICIAN</div>
+        <div class="tl-company">@ ELLYZA ENGINEERING WORKS</div>
+        <div class="tl-date">2025 – 2026</div>
+      </div>
+      <ul class="tl-body">
+        <li>Provided hardware and software troubleshooting support to staff</li>
+        <li>Assisted in system maintenance and monitoring</li>
+        <li>Organized and maintained office documentation</li>
+        <li>Delivered technical support across departments</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-header">
+        <div class="tl-title">FRONT-END DEVELOPER</div>
+        <div class="tl-company">@ PROWEAVER INC.</div>
+        <div class="tl-date">2024 – 2025</div>
+      </div>
+      <ul class="tl-body">
+        <li>Created custom websites for small and medium-sized businesses</li>
+        <li>Built responsive, user-friendly designs using HTML and CSS</li>
+        <li>Collaborated with team members to meet project deliverables</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header">// PROJECTS.DIR</div>
+  <div class="section-sub">BUILD LOG</div>
+  <div class="section-line"></div>
+  <div class="projects-grid">
+    <div class="project-card">
+      <div class="project-bar">
+        <div class="t-dot red"></div>
+        <div class="t-dot yellow"></div>
+        <div class="t-dot green"></div>
+        <div class="project-bar-title">gym_management_system.exe</div>
+      </div>
+      <div class="project-content">
+        <div class="project-name">GYM MANAGEMENT SYSTEM</div>
+        <div class="project-role">> ROLE: DATABASE MANAGER</div>
+        <p class="project-desc">Capstone project for managing gym member records end-to-end. Designed and managed the relational database, ensured data integrity, and collaborated with the dev team to integrate the database layer with the full application stack.</p>
+        <div class="project-tags">
+          <span class="tag">SQL</span>
+          <span class="tag">DATABASE DESIGN</span>
+          <span class="tag">C#</span>
+          <span class="tag">CAPSTONE</span>
+        </div>
+        <div class="project-links">
+          <span class="proj-link">[ 2026 CAPSTONE ]</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-bar">
+        <div class="t-dot red"></div>
+        <div class="t-dot yellow"></div>
+        <div class="t-dot green"></div>
+        <div class="project-bar-title">client_websites.html</div>
+      </div>
+      <div class="project-content">
+        <div class="project-name">CLIENT WEBSITES</div>
+        <div class="project-role">> ROLE: FRONT-END DEVELOPER</div>
+        <p class="project-desc">Delivered multiple custom websites for SMB clients during internship at Proweaver Inc. Each site was built from scratch with HTML and CSS, following responsive design principles and client brand requirements.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">RESPONSIVE DESIGN</span>
+          <span class="tag">SMB</span>
+        </div>
+        <div class="project-links">
+          <span class="proj-link">[ PROWEAVER 2024–25 ]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">// CONTACT.SH</div>
+  <div class="section-sub">OPEN A CHANNEL</div>
+  <div class="section-line"></div>
+  <div class="contact-inner">
+    <div class="contact-terminal">
+      <div class="terminal-bar">
+        <div class="t-dot red"></div>
+        <div class="t-dot yellow"></div>
+        <div class="t-dot green"></div>
+        <div class="t-title">contact_info.json</div>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">user@portfolio:~$</span> cat contact_info.json</p>
+        <br>
+        <p class="info-line">{</p>
+        <p class="info-line">&nbsp;&nbsp;<span class="info-label">"name"</span>: <span class="info-value">"Paulo Miguel A. Balorio"</span>,</p>
+        <p class="info-line">&nbsp;&nbsp;<span class="info-label">"phone"</span>: <a href="tel:+639984761880" class="info-link">"+63 998 476 1880"</a>,</p>
+        <p class="info-line">&nbsp;&nbsp;<span class="info-label">"email"</span>: <a href="mailto:balorio.paulomiguel@gmail.com" class="info-link">"balorio.paulomiguel@gmail.com"</a>,</p>
+        <p class="info-line">&nbsp;&nbsp;<span class="info-label">"location"</span>: <span class="info-value">"Purok Caimito Jaclupan, Talisay City, Cebu"</span>,</p>
+        <p class="info-line">}</p>
+        <br>
+        <p><span class="prompt">user@portfolio:~$</span> <span class="blink">&#9608;</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 PAULO MIGUEL A. BALORIO — ALL SYSTEMS OPERATIONAL
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
